@@ -122,7 +122,7 @@ function _git_ps1 {
   PS1="${PS1}\[$(_term_reset)\]"
   PS1="${PS1}\$ "
   if [ -z "$CUSTOM_TITLEBAR" ]; then
-     _titlebar "git $R$D"
+      _titlebar "git $R: $B:$D"
   fi
 }
 function my_ps1() {
